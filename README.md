@@ -6,7 +6,7 @@ A plugin for [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr). Formerly
 
 When a VOD stream fails to start on one provider account (for example HTTP 458, 404 or a timeout), this retries the same title on the next account that carries it. It remembers the failure, so later requests go straight to a working account.
 
-Tested on Dispatcharr 0.33.0.
+Tested on Dispatcharr 0.33.0 and 0.34.1.
 
 Works with [M3U Failover](https://github.com/Brxdy22/Dispatcharr-M3U-Failover) and [Gluetun AutoSwitch](https://github.com/Brxdy22/Dispatcharr-Gluetun-AutoSwitch-Plugin). All three together cover provider URL failover, account failover for VOD, and VPN exit switching.
 
@@ -16,7 +16,7 @@ See [Dispatcharr Failover Stack](https://github.com/Brxdy22/Dispatcharr-Failover
 
 Copy this repository's files into `/data/plugins/failover_manager` in your Dispatcharr data folder, then enable **Failover Manager** on the Plugins page.
 
-Or download `failover_manager-1.6.0.1.zip` from Releases and import it on the Plugins page. Use that zip rather than GitHub's source zip, because Dispatcharr names the plugin after the zip's top folder.
+Or download `failover_manager-1.6.0.2.zip` from Releases and import it on the Plugins page. Use that zip rather than GitHub's source zip, because Dispatcharr names the plugin after the zip's top folder.
 
 ## Upgrading from VOD Failover
 
